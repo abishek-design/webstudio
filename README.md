@@ -1,6 +1,6 @@
-# Forma Studio
+# WebStudio
 
-Forma Studio is a responsive digital design studio website built with Next.js and React. It presents an independent studio's services, selected projects, and contact form in a polished single-page experience.
+Web Studio is a responsive digital design studio website built with Next.js and React. It presents an independent studio's services, selected projects, and contact form in a polished single-page experience.
 
 ## Features
 
