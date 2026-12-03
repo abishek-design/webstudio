@@ -190,9 +190,9 @@ button, input, textarea { font: inherit; }
   .work-section { padding-top: 15px; }
 }
 @media (max-width: 560px) {
-  .section-wrap, .nav-shell { width: min(100% - 36px, 460px); }
+  .section-wrap, .nav-shell { width: min(100% - 36px, 640px); }
   .site-header { position: sticky; left: auto; transform: none; }
-  .nav-shell { height: auto; min-height: 68px; flex-wrap: wrap; align-content: flex-start; }
+  .nav-shell { height: auto; min-height: 68px; flex-wrap: wrap; align-content: center; }
   .nav-links { position: static; display: none; flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 16px 16px; border: 0; background: var(--background); color: var(--muted-foreground); }
   .nav-links.is-open { display: flex; }
   .nav-links a { min-height: 48px; }
